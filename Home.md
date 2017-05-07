@@ -6,7 +6,7 @@
 
 Usually an Android application scanner is a set of algorithms and tools that attemp to analyze, classify, inspect and generate a result given an Android sample application.
 
-##What a malware is
+## What a malware is
 
 Droidefense teams understands term malware as a, short word for malicious software, which basically is defined as any software used to disrupt computer operations, gather sensitive information, gain access to private computer systems, or display unwanted advertising. Within this description we found several categories in where malware samples can be classified.
 
