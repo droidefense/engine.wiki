@@ -21,7 +21,7 @@ cd engine
 
 ## Building script
 
-In case you are wondering what the hellis the script doing, please check it out:
+In case you are wondering what the hell the script doing, please check it out:
 
 ```bash
 #!/bin/bash
