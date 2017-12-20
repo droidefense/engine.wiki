@@ -3,15 +3,15 @@ Keep in mind that used version is under continuous development.
 
 ## Download sample
 
-Analyzed sample is avaiable for download at: 
+Analyzed sample is available for download at: 
 
 [https://github.com/droidefense/test-apps/raw/master/pornoplayer2.apk](https://github.com/droidefense/test-apps/raw/master/pornoplayer2.apk).
 
-Be aware that this sample is categorized as malwara, so use it at your own risk.
+Be aware that this sample is categorized as malware, so use it at your own risk.
 
 ## JSON report
 
-Take into consideration tha dynamic analysis, rule analyis and machine learning analysis results 
+Take into consideration the dynamic analysis, rule analysis and machine learning analysis results 
 **are excluded** from json report due to the high amount number of lines of resulting file.
 
 ```json
