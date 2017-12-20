@@ -17822,4 +17822,4 @@ Take into consideration that dynamic analysis graph result files are not attache
 
 ## Basic Call Graph
 
-Here you have a sample of generated Graph. 
+Here you have a sample of generated Graph. [basic_cfg_sample_banker.pdf](https://github.com/droidefense/engine/files/1575176/basic_cfg_sample_banker.pdf)
